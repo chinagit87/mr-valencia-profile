@@ -79,7 +79,7 @@ span a:hover{
 }
 h4{
     text-align: center;
-    padding: 1.5rem 0;
+    padding-bottom: 1rem;
 }
 /* family div starts here. */
 
@@ -120,7 +120,7 @@ hr{
 }
 .wife-details{
     text-align: left;
-    padding: 0 0.5rem;
+    padding: 1.5rem 0.5rem 1rem 0.5rem;
 }
 /* wife's bio section ends here. */
 
@@ -151,11 +151,18 @@ td{
 /* button ends here. */
  .homepage-button{
     text-align: center;
-    margin: 3rem 0 2rem 0;    
+    margin: 10rem 0 2rem 0;    
  }
 /* button ends here. */
 
 footer{
+    background-color: rgb(36, 36, 96);
+    color: #fff;
+    text-align: center;
+    margin-top: 2rems;
+    padding: 0.2rem;
+}
+.family-footer{
     background-color: rgb(36, 36, 96);
     color: #fff;
     text-align: center;
